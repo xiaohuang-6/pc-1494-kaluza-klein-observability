@@ -1,0 +1,66 @@
+{
+  "files": {
+    "README.md": {
+      "bytes": 4294,
+      "sha256": "30531aa148f6820679c7d1e8f5b551093edb71dda663d7903779a02921b9e54d"
+    },
+    "check_output.txt": {
+      "bytes": 1221,
+      "sha256": "49a4bce33abb5b07a9b546a6f0c1246b1ab80f1b3e147e0b845d63aeff2ede32"
+    },
+    "cpp/kk_crosscheck.cpp": {
+      "bytes": 30324,
+      "sha256": "85ce291f6d5cc878938aa85f7afc23115b790f4853e1a8908a7e6d8578cd38a3"
+    },
+    "data/audit_report.json": {
+      "bytes": 7101,
+      "sha256": "9a34286e95586e3a0d6adc5f53876143f2626f1026df24f94542b7811806617b"
+    },
+    "data/certificates.json": {
+      "bytes": 29511,
+      "sha256": "76e2b9daf6d5e83354086f6af9cededaf1df520171ef747be9f55df04caf2f7c"
+    },
+    "data/cpp_results.json": {
+      "bytes": 2882,
+      "sha256": "74f51847614cdb4e06a15e5f35765110b52c63576372ed45f64f88faf973914d"
+    },
+    "log.md": {
+      "bytes": 3864,
+      "sha256": "f9eaedb153b14706e42915ebf28b36cffa2237f31db396c88d4d97cd57722220"
+    },
+    "proof.md": {
+      "bytes": 15059,
+      "sha256": "7e3cac4e17f75e7e959c87466725486db05300b8ae59e8d0d4a7c20adebd3f36"
+    },
+    "scripts/compute_all.py": {
+      "bytes": 60837,
+      "sha256": "33b843e2bdddbca67d4904cb7b1f2f87f9f0af100ed474f90807a72d2a502efd"
+    },
+    "sources.md": {
+      "bytes": 6175,
+      "sha256": "3a4af272a9d88664f608f15f92800ab4a3061e5299fc71e80b87619e1d324d0a"
+    },
+    "summary.json": {
+      "bytes": 640,
+      "sha256": "9f06207da28211c5258ea27d6a4b77c42d3f1c76bc5a3393b7ee2d5575563f93"
+    },
+    "tamper_test.py": {
+      "bytes": 7393,
+      "sha256": "26c4c1b6873fe67374f7dc24c55c3327b60fab1f41098f3bc72c0afbe8f6d182"
+    },
+    "trace/events.jsonl": {
+      "bytes": 114985,
+      "sha256": "0c3eaec28a632a0d32e0af5226586ae6b918ee69d327b2803fbd2486f40a7dde"
+    },
+    "verify.py": {
+      "bytes": 22378,
+      "sha256": "f466bbeb6979eb9c45805a101942763f1654a99f8b58b67606362f658104a5c9"
+    },
+    "verify.sh": {
+      "bytes": 341,
+      "sha256": "667bef26875b09971df18a6a5f3d6f8aa1329037c0c8bd25170cbac6f3cb09ca"
+    }
+  },
+  "problem": "PC-001494",
+  "schema": "pc-manifest/1"
+}

@@ -1,0 +1,21 @@
+{
+  "audit_checked": 10,
+  "audit_flagged": 6,
+  "cpp_add_t2_max_rel_err": 1.365e-16,
+  "cpp_asimov_ratio_max_rel_err": 1.438e-15,
+  "cpp_cw_gear_max_rel_err": 2.072e-16,
+  "cpp_cwld_vis_max_abs_err": 4.996e-16,
+  "cpp_lumi_max_rel_err": 1.919e-15,
+  "cpp_rs_sl_ferm_max_rel_err": 9.493e-10,
+  "cpp_rs_sl_gauge35_max_rel_err": 5.203e-08,
+  "cpp_rs_sl_grav_max_rel_err": 8.368e-08,
+  "dps": 80,
+  "leak_hits": 0,
+  "manifest_files": 15,
+  "t1_eotwash_MD_TeV": 4.002345,
+  "t2_gauge_x1_L35": 2.44989428,
+  "t3_crit_kR_diphoton": 10.886345,
+  "t4_snowmass_fit_max_rel_res": 0.011101,
+  "t5_asimov_ratio_b10": 3.474631,
+  "trace_events": 302
+}

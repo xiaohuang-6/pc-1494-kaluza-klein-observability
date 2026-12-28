@@ -1,0 +1,152 @@
+{
+  "checked_by_calculation": [
+    {
+      "computed_value": "0.480563 mm",
+      "flagged": false,
+      "id": "pdg2026_eq84_11_delta2_R",
+      "note": "Exact M_P=2.435e18 GeV yields 0.4805 mm (4% below ~0.5 mm order-of-magnitude quote).",
+      "printed_value": "0.5 mm (for delta=2, M_D=1 TeV)",
+      "rel_diff": 0.038874,
+      "source": "PDG 2026 Sec. 84, Eq. (84.11) (p. 3)"
+    },
+    {
+      "computed_value": "4.002345 TeV",
+      "flagged": false,
+      "id": "pdg2026_eq84_12_eotwash_MD",
+      "note": "Exact conversion in R^2 M_D^4 = M_P^2 convention matches 4.0 TeV to <1%.",
+      "printed_value": "4.0 TeV (from R < 30 um, delta=2)",
+      "rel_diff": 0.000586,
+      "source": "PDG 2026 Sec. 84.2.2 (p. 3) / Lee et al. 2002.11761"
+    },
+    {
+      "computed_value": "g_5 = 2.802496 / sqrt(k)",
+      "flagged": true,
+      "id": "pdg2026_eq84_19_g5_coupling",
+      "note": "Exact g_4*sqrt(pi*kR) gives 2.802/sqrt(k); 4/sqrt(k) is 42.8% high unless g_4~0.71 (e.g. SU(2) at k*pi*R~35 gives 3.85).",
+      "printed_value": "g_5 ~ 4 / sqrt(k) (at kR ~ 10, g_4 ~ 0.5)",
+      "rel_diff": 0.427299,
+      "source": "PDG 2026 Sec. 84.3.1, Eq. (84.19) (p. 7)"
+    },
+    {
+      "computed_value": "x1_exact(k*pi*R=35) = 2.449894",
+      "flagged": true,
+      "id": "pdg2026_eq84_20_gauge_x1",
+      "note": "McMahon asymptotic formula underestimates the exact UV-log-shifted KK gauge mass x1=2.4499 by 3.82% (and overestimates graviton x1=3.8317 by +2.49%).",
+      "printed_value": "3*pi/4 = 2.356194 (alpha=0, n=1)",
+      "rel_diff": 0.038246,
+      "source": "PDG 2026 Sec. 84.3.1, Eq. (84.20) (p. 7) vs FKRW 0701150"
+    },
+    {
+      "computed_value": "B(X->HH)*B(H->bb)^2 = 3.39% (bulk G), 7.80% (radion)",
+      "flagged": true,
+      "id": "cms_2407_13872_BR_HH_4b_label",
+      "note": "Oliveira Figs. 4.5 & 4.10 show B(G_bulk->HH)~0.10 and B(R->HH)~0.23; prose omits B(H->bb)^2=0.3392 (factor 2.95x label mismatch; experimental limit plots remain unaffected).",
+      "printed_value": "B(X->HH->bbbb) = 10% (bulk graviton), 23% (radion)",
+      "rel_diff": 1.948202,
+      "source": "arXiv:2407.13872v2 Sec. 1 (p. 2) vs Oliveira 1404.0102v4 Figs. 4.5 & 4.10"
+    },
+    {
+      "computed_value": "1 + 12*(m_i/m_G)^2 + 56*(m_i/m_G)^4 (SymPy rest-frame projector)",
+      "flagged": true,
+      "id": "oliveira_1404_0102_eqA4a_exponent",
+      "note": "At r=(m_i/m_G)^2=0.05 (m_G~408 GeV for Z), printed A_i=4.4000 vs exact 1.7400 (152.9% error); also Eq. (A.5) prints (1 - 8/3*r) instead of exact (1 + 8/3*r) and 1/(80*pi) vs 1/(160*pi) for Dirac.",
+      "printed_value": "1 + 12*(m_i/m_G)^2 + 56*(m_i/m_G)^2",
+      "rel_diff": 1.528736,
+      "source": "arXiv:1404.0102v4 Appendix A Eq. (A.4a) (p. 24)"
+    },
+    {
+      "computed_value": "exp(50*pi) = 10^68.22; exp(11.5*pi) = 10^15.69",
+      "flagged": true,
+      "id": "rs_9905221_krc_50_typo",
+      "note": "Text conflated kr_c with k*r_c*pi (~35-37); hep-ph/9909255 corrects it to kr_c ~ 12.",
+      "printed_value": "kr_c ~ 50 (for exp(k*r_c*pi) ~ 10^15)",
+      "rel_diff": 3.347826,
+      "source": "arXiv:hep-ph/9905221v1 Sec. 4 (p. 6) vs hep-ph/9909255v1 (p. 2)"
+    },
+    {
+      "computed_value": "M_5sigma/sqrt(s): 0.2500 (14 TeV, 3 ab^-1) -> 0.1620 (500 TeV, 100 ab^-1)",
+      "flagged": true,
+      "id": "snowmass_2209_13128_table5_scaling_drift",
+      "note": "35.2% drop reflects non-quadratic luminosity scaling: L_int/s falls by 38x from HL-LHC to 500 TeV Collider-in-the-Sea.",
+      "printed_value": "'roughly one quarter of sqrt(s)' across pp colliders",
+      "rel_diff": 0.352,
+      "source": "arXiv:2209.13128v2 Sec. 9.4 Table 5 (p. 49)"
+    },
+    {
+      "computed_value": "5.112098 meV",
+      "flagged": false,
+      "id": "eotwash_2002_11761_yukawa_mass",
+      "note": "Exact hbar*c / 38.6 um = 5.112 meV matches quoted 5.1 meV.",
+      "printed_value": "5.1 meV (from lambda < 38.6 um)",
+      "rel_diff": 0.002372,
+      "source": "arXiv:2002.11761v1 (p. 5)"
+    },
+    {
+      "computed_value": "38.578508 M_P",
+      "flagged": false,
+      "id": "pdg2026_k_max_40MP",
+      "note": "Exact sqrt(48*pi^3) = 38.578 M_P matches ~40 M_P to 3.6%.",
+      "printed_value": "sqrt(2*l_5)*M_P ~ 40 M_P (l_5 = 24*pi^3)",
+      "rel_diff": 0.035537,
+      "source": "PDG 2026 Sec. 84.3.1.3 (p. 9)"
+    }
+  ],
+  "counts": {
+    "checked_by_calculation": 10,
+    "flagged_by_calculation": 6,
+    "manual_reading_only": 10
+  },
+  "manual_reading_only": [
+    {
+      "finding": "Text reads 'depending on the sign chosen in Eq. (9)' \u2014 broken legacy cross-reference to Eq. (84.13).",
+      "id": "pdg2026_sec84_2_4_2_eq9_xref",
+      "source": "PDG 2026 Sec. 84.2.4.2 (p. 5 PNG)"
+    },
+    {
+      "finding": "Plot legend reads 'Pred + ADD GRW (M_S = 9 TeV)' whereas the caption immediately below reads '(GRW convention with M_S = 6 TeV)'.",
+      "id": "cms_2405_09320_fig6_MS_label",
+      "source": "arXiv:2405.09320v2 Fig. 6 (p. 12/PDF p. 14 PNG)"
+    },
+    {
+      "finding": "Caption reads 'kr_c*pi = 13' whereas text immediately above specifies 'kl = 35'.",
+      "id": "oliveira_1404_0102_fig4_9_caption",
+      "source": "arXiv:1404.0102v4 Fig. 4.9 (p. 21)"
+    },
+    {
+      "finding": "Abstract rounds 10%-width radion upper limit to '12.5-0.35 fb' while Sec. 8 prints '12.48-0.35 fb'.",
+      "id": "cms_2407_13872_rounding_12p5_vs_12p48",
+      "source": "arXiv:2407.13872v2 Abstract vs Sec. 8"
+    },
+    {
+      "finding": "Horndeski paragraph prints 'sqrt(s_hat) < g_* M_2' (reversed inequality typo); ADD Sec. 8.2.4 correctly prints 's_hat > M_D^2'.",
+      "id": "atlas_2102_10874_sec8_2_3_trunc_ineq",
+      "source": "arXiv:2102.10874v2 Sec. 8.2.3 (p. 28) vs Sec. 8.2.4 (p. 29 PNG)"
+    },
+    {
+      "finding": "Abstract quotes 101 fb^-1 (2017-2018); combined with earlier 36 fb^-1 (2016) yields 137 fb^-1 quoted by PDG.",
+      "id": "cms_2107_13021_lumi_101_vs_137",
+      "source": "arXiv:2107.13021v2 Abstract vs Sec. 7 & PDG Ref. [31]"
+    },
+    {
+      "finding": "Opens with explicit disclaimer 'This section is not yet complete' \u2014 KK projections live across Sec. 6.1 and Sec. 9.4 Table 5 (embedded image).",
+      "id": "snowmass_2209_13128_sec6_note",
+      "source": "arXiv:2209.13128v2 Sec. 6 (p. 27)"
+    },
+    {
+      "finding": "Confirmed published 7 Feb 2025 as JHEP 02 (2025) 040; appendix p. 25 of arXiv v2 begins with A. Tumasyan, consistent with PDG Ref. [122].",
+      "id": "crossref_cms_2407_13872_jhep",
+      "source": "Crossref DOI 10.1007/JHEP02(2025)040"
+    },
+    {
+      "finding": "Confirmed Dark Dimension scaling l ~ lambda*Lambda^(-1/4) ~ 1 um and species scale M_hat ~ lambda^(-1/3) Lambda^(1/12) M_pl^(2/3) ~ 10^9-10^10 GeV.",
+      "id": "montero_2205_12293_v3",
+      "source": "arXiv:2205.12293v3 (3 Mar 2023)"
+    },
+    {
+      "finding": "Confirmed continuum linear-dilaton clockwork metric ds^2 = exp(4k|y|/3)(dx^2 + dy^2) and mode profiles exp(-k|y|)[kR sin(n|y|/R) + cos(ny/R)].",
+      "id": "giudice_1610_07962_v1",
+      "source": "arXiv:1610.07962v1 (20 Oct 2016)"
+    }
+  ],
+  "schema": "pc1494-audit/1"
+}
